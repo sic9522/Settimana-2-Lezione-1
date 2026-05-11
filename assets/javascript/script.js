@@ -148,3 +148,21 @@ console.log(`n è pari e divisibile per tre? ${n % 2 === 0 && n % 3 === 0}`);
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 
+let latoa = 10;
+let latob = 20;
+let latoc = 10;
+let triangolo;
+
+if (latoa === latob && latob === latoc && latoc === latoa) {
+   triangolo = "equilatero";
+}
+
+else if (latoa === latob || latob === latoc || latoc === latoa ) {
+   triangolo = "isoscele";
+}
+
+else {
+   triangolo = "scaleno";
+}
+
+console.log(`Il perimetro è ${latoa + latob + latoc} ed è un triangolo ${triangolo}`);
